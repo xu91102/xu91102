@@ -7,7 +7,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from scripts.update_contributions import main
+from scripts.update_contributions import PROJECT_SUMMARIES, main
 
 
 START = "<!-- CONTRIBUTIONS:START -->"
@@ -61,7 +61,7 @@ class ProfileUpdateTests(unittest.TestCase):
         actual = self.readme.read_text(encoding="utf-8")
         self.assertIn("- **[REA](https://github.com/morluto/rea)**", actual)
         self.assertIn("img.shields.io/github/stars/morluto/rea?style=flat&color=gold", actual)
-        self.assertIn("Improve analysis accuracy, CLI/MCP reliability,", actual)
+        self.assertIn(PROJECT_SUMMARIES["morluto/rea"], actual)
         for forbidden in ["other/pending", "team/private", "xu91102/own", "/pull/", "Old content"]:
             self.assertNotIn(forbidden, actual)
         self.assertTrue(actual.startswith(ORIGINAL.split(START)[0]))
@@ -107,7 +107,7 @@ class ProfileUpdateTests(unittest.TestCase):
         old = pull_request("morluto/rea", "fix(javascript): report SVG script references")
         self.run_update([page([old])])
         actual = self.readme.read_text(encoding="utf-8")
-        self.assertIn("Improve analysis accuracy, CLI/MCP reliability,", actual)
+        self.assertIn(PROJECT_SUMMARIES["morluto/rea"], actual)
         self.assertNotIn("Report SVG script references", actual)
         modified = self.readme.stat().st_mtime_ns
         newer = pull_request(

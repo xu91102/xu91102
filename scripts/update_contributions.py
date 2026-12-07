@@ -22,7 +22,8 @@ DISPLAY_NAMES = {
 }
 PROJECT_SUMMARIES = {
     "morluto/rea": (
-        "Improve analysis accuracy, CLI/MCP reliability, and Playwright trace and HAR processing performance."
+        "Improve CLI/MCP inspection of tar archives and DDS, GLB, and Ogg Opus files. "
+        "Reduce memory use in HAR processing and PNG screenshot comparisons."
     ),
     "nicolargo/glances": (
         "Improve CSV, JSON, InfluxDB, and DuckDB exports; fix metric parsing and folder-list isolation."
@@ -37,7 +38,8 @@ PROJECT_SUMMARIES = {
         "Improve approval-required meeting-room booking guidance and cross-platform file-path validation."
     ),
     "stablyai/orca": (
-        "Fix terminal-name synchronization across paired devices and preserve uploaded file paths when terminal panes close."
+        "Sync terminal names across paired devices, show uploaded paths when panes close, "
+        "and fingerprint the native-chat model catalog using runnable CLI files."
     ),
     "markedjs/marked": "Fix CLI handling of explicitly empty string input.",
     "nexu-io/open-design": (
