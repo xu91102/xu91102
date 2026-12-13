@@ -19,35 +19,19 @@ DISPLAY_NAMES = {
     "cheeriojs/cheerio": "Cheerio",
     "markedjs/marked": "Marked",
     "nexu-io/open-design": "Open Design",
+    "stablyai/orca": "Orca",
+    "PrefectHQ/fastmcp": "FastMCP",
 }
 PROJECT_SUMMARIES = {
-    "morluto/rea": (
-        "Improve CLI/MCP inspection of tar archives and DDS, GLB, and Ogg Opus files. "
-        "Reduce memory use in HAR processing and PNG screenshot comparisons."
-    ),
-    "nicolargo/glances": (
-        "Improve CSV, JSON, InfluxDB, and DuckDB exports; fix metric parsing and folder-list isolation."
-    ),
-    "docsifyjs/docsify": (
-        "Improve search indexing, embedded-content caching, and link and script handling."
-    ),
-    "cheeriojs/cheerio": (
-        "Fix data and style handling for mixed selections and non-element nodes."
-    ),
-    "larksuite/cli": (
-        "Improve approval-required meeting-room booking guidance and cross-platform file-path validation."
-    ),
-    "stablyai/orca": (
-        "Sync terminal names across paired devices, show uploaded paths when panes close, "
-        "and fingerprint the native-chat model catalog using runnable CLI files."
-    ),
-    "markedjs/marked": "Fix CLI handling of explicitly empty string input.",
-    "nexu-io/open-design": (
-        "Stop automatic retries when a provider's hard quota or usage limit is exhausted."
-    ),
-    "PrefectHQ/fastmcp": (
-        "Make MCP list endpoints reject invalid cursors even when pagination is disabled."
-    ),
+    "morluto/rea": "Reduced MCP discovery time and memory use in PNG comparisons.",
+    "nicolargo/glances": "Fixed metric parsing and kept CSV columns aligned across samples.",
+    "docsifyjs/docsify": "Fixed stale search results and isolated embedded files by page.",
+    "stablyai/orca": "Synced terminal names across paired devices.",
+    "cheeriojs/cheerio": "Fixed data and style handling for mixed DOM selections.",
+    "larksuite/cli": "Fixed cross-platform path checks and clarified room booking approvals.",
+    "PrefectHQ/fastmcp": "Validated cursors even when pagination is disabled.",
+    "markedjs/marked": "Fixed how the CLI handles an explicitly empty string.",
+    "nexu-io/open-design": "Stopped automatic retries when a provider's quota runs out.",
 }
 QUERY = """
 query($login: String!, $cursor: String) {
