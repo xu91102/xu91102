@@ -1,20 +1,4 @@
-<h1 align="center">Hi, I'm hhang</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2600&pause=800&color=58A6FF&center=true&vCenter=true&width=720&lines=AI+Coding+Workflow+Builder;Automation+%2F+Harness+Engineering;Working+from+home%2C+shipping+from+terminal" alt="Typing SVG" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/xu91102?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-58A6FF?style=for-the-badge&logo=github&logoColor=white" alt="repositories" />
-  </a>
-  <a href="https://github.com/xu91102?tab=stars">
-    <img src="https://img.shields.io/badge/Starred-F8D866?style=for-the-badge&logo=github-sponsors&logoColor=24292F" alt="stars" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=xu91102&style=for-the-badge&color=58A6FF" alt="profile views" />
-</p>
-
----
+<img width="100%" src="assets/hhang.svg" alt="hhang · AI agent infrastructure &amp; developer tools">
 
 ### Focus
 
@@ -24,18 +8,34 @@ I build and refine personal AI coding workflows, reusable engineering harnesses,
 - Interested in: AI-assisted development, agent workflows, automation, productivity tooling
 - Current mode: working from home, iterating from the terminal
 
+### Performance highlights
+
+<p align="center">
+  <a href="https://github.com/morluto/rea/pull/12237"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mcp-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/mcp-light.svg">
+    <img width="390" alt="MCP tool discovery · First tool list · artifact scope · 931 ms to 142 ms (85% lower latency) · REA #12237" src="assets/mcp-light.svg">
+  </picture></a>
+  &nbsp;
+  <a href="https://github.com/morluto/rea/pull/14031"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/trace-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/trace-light.svg">
+    <img width="390" alt="Playwright trace pagination · 900 warm page projections · 44.2 ms to 4.7 ms (9.4× faster projection) · REA #14031" src="assets/trace-light.svg">
+  </picture></a>
+</p>
+
 ### Contributing to
 
 <!-- CONTRIBUTIONS:START -->
-- **[REA](https://github.com/morluto/rea)** [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat&color=gold)](https://github.com/morluto/rea) - Improve CLI/MCP inspection of tar archives and DDS, GLB, and Ogg Opus files. Reduce memory use in HAR processing and PNG screenshot comparisons.
-- **[Glances](https://github.com/nicolargo/glances)** [![GitHub stars](https://img.shields.io/github/stars/nicolargo/glances?style=flat&color=gold)](https://github.com/nicolargo/glances) - Improve CSV, JSON, InfluxDB, and DuckDB exports; fix metric parsing and folder-list isolation.
-- **[Docsify](https://github.com/docsifyjs/docsify)** [![GitHub stars](https://img.shields.io/github/stars/docsifyjs/docsify?style=flat&color=gold)](https://github.com/docsifyjs/docsify) - Improve search indexing, embedded-content caching, and link and script handling.
-- **[orca](https://github.com/stablyai/orca)** [![GitHub stars](https://img.shields.io/github/stars/stablyai/orca?style=flat&color=gold)](https://github.com/stablyai/orca) - Sync terminal names across paired devices, show uploaded paths when panes close, and fingerprint the native-chat model catalog using runnable CLI files.
-- **[Cheerio](https://github.com/cheeriojs/cheerio)** [![GitHub stars](https://img.shields.io/github/stars/cheeriojs/cheerio?style=flat&color=gold)](https://github.com/cheeriojs/cheerio) - Fix data and style handling for mixed selections and non-element nodes.
-- **[Lark CLI](https://github.com/larksuite/cli)** [![GitHub stars](https://img.shields.io/github/stars/larksuite/cli?style=flat&color=gold)](https://github.com/larksuite/cli) - Improve approval-required meeting-room booking guidance and cross-platform file-path validation.
-- **[Marked](https://github.com/markedjs/marked)** [![GitHub stars](https://img.shields.io/github/stars/markedjs/marked?style=flat&color=gold)](https://github.com/markedjs/marked) - Fix CLI handling of explicitly empty string input.
-- **[Open Design](https://github.com/nexu-io/open-design)** [![GitHub stars](https://img.shields.io/github/stars/nexu-io/open-design?style=flat&color=gold)](https://github.com/nexu-io/open-design) - Stop automatic retries when a provider's hard quota or usage limit is exhausted.
-- **[fastmcp](https://github.com/PrefectHQ/fastmcp)** [![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/fastmcp?style=flat&color=gold)](https://github.com/PrefectHQ/fastmcp) - Make MCP list endpoints reject invalid cursors even when pagination is disabled.
+- **[REA](https://github.com/morluto/rea)** [![GitHub stars](https://img.shields.io/github/stars/morluto/rea?style=flat&color=gold)](https://github.com/morluto/rea) - Reduced MCP discovery time and memory use in PNG comparisons.
+- **[Glances](https://github.com/nicolargo/glances)** [![GitHub stars](https://img.shields.io/github/stars/nicolargo/glances?style=flat&color=gold)](https://github.com/nicolargo/glances) - Fixed metric parsing and kept CSV columns aligned across samples.
+- **[Docsify](https://github.com/docsifyjs/docsify)** [![GitHub stars](https://img.shields.io/github/stars/docsifyjs/docsify?style=flat&color=gold)](https://github.com/docsifyjs/docsify) - Fixed stale search results and isolated embedded files by page.
+- **[Orca](https://github.com/stablyai/orca)** [![GitHub stars](https://img.shields.io/github/stars/stablyai/orca?style=flat&color=gold)](https://github.com/stablyai/orca) - Synced terminal names across paired devices.
+- **[Cheerio](https://github.com/cheeriojs/cheerio)** [![GitHub stars](https://img.shields.io/github/stars/cheeriojs/cheerio?style=flat&color=gold)](https://github.com/cheeriojs/cheerio) - Fixed data and style handling for mixed DOM selections.
+- **[Lark CLI](https://github.com/larksuite/cli)** [![GitHub stars](https://img.shields.io/github/stars/larksuite/cli?style=flat&color=gold)](https://github.com/larksuite/cli) - Fixed cross-platform path checks and clarified room booking approvals.
+- **[Marked](https://github.com/markedjs/marked)** [![GitHub stars](https://img.shields.io/github/stars/markedjs/marked?style=flat&color=gold)](https://github.com/markedjs/marked) - Fixed how the CLI handles an explicitly empty string.
+- **[Open Design](https://github.com/nexu-io/open-design)** [![GitHub stars](https://img.shields.io/github/stars/nexu-io/open-design?style=flat&color=gold)](https://github.com/nexu-io/open-design) - Stopped automatic retries when a provider's quota runs out.
+- **[FastMCP](https://github.com/PrefectHQ/fastmcp)** [![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/fastmcp?style=flat&color=gold)](https://github.com/PrefectHQ/fastmcp) - Validated cursors even when pagination is disabled.
 <!-- CONTRIBUTIONS:END -->
 
 ### Stack
@@ -59,4 +59,3 @@ I build and refine personal AI coding workflows, reusable engineering harnesses,
     <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/xu91102/xu91102/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
-

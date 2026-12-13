@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="192" viewBox="0 0 390 192" font-family="Segoe UI, Arial, sans-serif">
+  <title>MCP tool discovery · 85% lower latency</title>
+  <rect x=".5" y=".5" width="389" height="191" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="19" y="32" font-size="17" font-weight="600" fill="#f0f6fc">MCP tool discovery</text>
+  <path d="M360 32l10-10m-9 0h9v9" stroke="#a0adbc" fill="none" stroke-width="1.5"/>
+  <text x="18" y="76" font-size="33" font-weight="700" fill="#f0f6fc">85%</text>
+  <text x="101" y="75" font-size="15" font-weight="600" fill="#46d5a1">lower latency</text>
+  <g font-family="Consolas, monospace" font-size="13">
+    <g fill="#a0adbc">
+      <text x="19" y="109">Before</text>
+      <text x="19" y="135">After</text>
+    </g>
+    <rect x="80" y="101" width="216" height="7" rx="2" fill="#53657b"/>
+    <rect x="80" y="127" width="32.9" height="7" rx="2" fill="#46d5a1"/>
+    <g fill="#f0f6fc" text-anchor="end">
+      <text x="371" y="109">931 ms</text>
+      <text x="371" y="135">142 ms</text>
+    </g>
+  </g>
+  <text x="19" y="169" font-size="13.5" fill="#a0adbc">First tool list · artifact scope · REA #12237</text>
+</svg>
